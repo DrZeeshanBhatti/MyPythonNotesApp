@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#BEE6FF"> <!-- light blue -->
+
+    <ImageView
+        android:id="@+id/img_python_logo"
+        android:layout_width="120dp"
+        android:layout_height="120dp"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="140dp"
+        android:contentDescription="Python Logo"
+        android:src="@drawable/python_logo" />
+
+    <ImageView
+        android:id="@+id/img_app_logo"
+        android:layout_width="80dp"
+        android:layout_height="80dp"
+        android:layout_below="@id/img_python_logo"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="16dp"
+        android:contentDescription="App Logo"
+        android:src="@drawable/app_logo" />
+
+    <TextView
+        android:id="@+id/tv_app_title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/img_app_logo"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="12dp"
+        android:text="Python Notes"
+        android:textSize="22sp"
+        android:textStyle="bold" />
+
+</RelativeLayout>
